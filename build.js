@@ -15,8 +15,7 @@ async function build () {
 
   const data = {
     name: chalk.red('              Eric Newport'),
-    work1: chalk.blue('Software Engineer 👨‍💻 Developer Mentor 👨‍🏫 Career Coach 🧗'),
-    work2: chalk.blue('and Wearer of Many Hats 🎩 '),
+    work: chalk.blue('Software Engineer'),
     mastodon: chalk.gray('https://mastodon.social/') + chalk.cyan('@kethinov'),
     twitter: chalk.gray('https://twitter.com/') + chalk.cyan('kethinov'),
     npm: chalk.gray('https://npmjs.com/') + chalk.cyan('~kethinov'),
@@ -40,8 +39,7 @@ async function build () {
 
   const newline = '\n'
   const heading = `${data.name}`
-  const working1 = `${data.labelWork}  ${data.work1}`
-  const working2 = `${data.labelWork}  ${data.work2}`
+  const working = `${data.labelWork}  ${data.work}`
   const mastodoning = `${data.labelMastodon}  ${data.mastodon}`
   const twittering = `${data.labelTwitter}  ${data.twitter}`
   const npm = `${data.labelnpm}  ${data.npm}`
@@ -54,8 +52,7 @@ async function build () {
 
   const output = heading +
                   newline + newline +
-                  working1 + newline +
-                  working2 + newline + newline +
+                  working + newline + newline +
                   mastodoning + newline +
                   twittering + newline +
                   npm + newline +

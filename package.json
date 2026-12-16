@@ -1,35 +1,15 @@
 {
   "name": "kethinov",
   "description": "A personal card for Eric Newport.",
+  "version": "1.0.9",
   "author": "Eric Newport <kethinov@gmail.com>",
-  "version": "1.0.8",
-  "homepage": "http://kethinov.com",
   "license": "CC-BY-4.0",
-  "main": "/bin/card.js",
-  "bin": {
-    "kethinov": "./bin/card.js"
-  },
-  "files": [
-    "bin/card.js",
-    "bin/output"
-  ],
+  "homepage": "http://kethinov.com",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/kethinov/card.git"
   },
-  "dependencies": {},
-  "devDependencies": {
-    "boxen": "8.0.1",
-    "chalk": "5.6.2",
-    "standard": "17.1.2"
-  },
-  "scripts": {
-    "build": "node build.js",
-    "d": "npm run build && node ./bin/card.js",
-    "dev": "npm run build && node ./bin/card.js",
-    "lint": "standard",
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
+  "funding": "https://www.paypal.com/paypalme/newport",
   "keywords": [
     "card",
     "npm",
@@ -37,5 +17,29 @@
     "npx",
     "npx card",
     "business card"
-  ]
+  ],
+  "main": "bin/card.js",
+  "bin": {
+    "kethinov": "./bin/card.js"
+  },
+  "files": [
+    "bin/card.js",
+    "bin/output"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "boxen": "9.0.0",
+    "chalk": "6.0.1",
+    "standard": "17.1.2"
+  },
+  "scripts": {
+    "d": "npm run build && node ./bin/card.js",
+    "dev": "npm run build && node ./bin/card.js",
+    "build": "node build.js",
+    "lint": "standard",
+    "test": "npm run lint"
+  }
 }
